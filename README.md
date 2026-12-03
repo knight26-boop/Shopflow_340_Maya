@@ -47,4 +47,3 @@
     - import repository to Netlify
     - add env vars
     - deployed environment
-    - created envcheck.js to check env variables and connection info for troubleshooting
